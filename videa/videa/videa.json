@@ -1,0 +1,60 @@
+{
+  "verze": 1,
+  "poznamka": "Cesty jsou relativní k umístění tohoto souboru. Klíče odpovídají zneniKlic disciplíny v aplikaci.",
+  "discipliny": {
+    "dohledavka": {
+      "nazev": "Dohledávka pohozené zvěře",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "dohledavka-1",
+          "nazev": "O co jde",
+          "soubor": "dohledavka/Dohledavka_1_O_co_jde.mp4",
+          "nahled": "dohledavka/Dohledavka_1_O_co_jde.jpg",
+          "delkaSekund": 23,
+          "velikostBajtu": 861479
+        },
+        {
+          "id": "dohledavka-2",
+          "nazev": "Průběh",
+          "soubor": "dohledavka/Dohledavka_2_Prubeh.mp4",
+          "nahled": "dohledavka/Dohledavka_2_Prubeh.jpg",
+          "delkaSekund": 30,
+          "velikostBajtu": 1460892
+        },
+        {
+          "id": "dohledavka-3",
+          "nazev": "Čas a známky",
+          "soubor": "dohledavka/Dohledavka_3_Cas_a_znamky.mp4",
+          "nahled": "dohledavka/Dohledavka_3_Cas_a_znamky.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 478135
+        },
+        {
+          "id": "dohledavka-4",
+          "nazev": "Povely",
+          "soubor": "dohledavka/Dohledavka_4_Povely.mp4",
+          "nahled": "dohledavka/Dohledavka_4_Povely.jpg",
+          "delkaSekund": 38,
+          "velikostBajtu": 1697260
+        },
+        {
+          "id": "dohledavka-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "dohledavka/Dohledavka_5_Nejcastejsi_chyby.mp4",
+          "nahled": "dohledavka/Dohledavka_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 623733
+        },
+        {
+          "id": "dohledavka-6",
+          "nazev": "Tip na výcvik",
+          "soubor": "dohledavka/Dohledavka_6_Tip_na_vycvik.mp4",
+          "nahled": "dohledavka/Dohledavka_6_Tip_na_vycvik.jpg",
+          "delkaSekund": 19,
+          "velikostBajtu": 737011
+        }
+      ]
+    }
+  }
+}
