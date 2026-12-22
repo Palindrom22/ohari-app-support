@@ -1,9 +1,9 @@
 {
-  "verze": 1,
-  "poznamka": "Cesty jsou relativní k umístění tohoto souboru. Klíče odpovídají zneniKlic disciplíny v aplikaci.",
+  "verze": 3,
+  "poznamka": "Cesty jsou relativní k umístění tohoto souboru. Klíče odpovídají zneniKlic disciplíny v aplikaci. Více klíčů může sdílet stejná videa.",
   "discipliny": {
     "dohledavka": {
-      "nazev": "Dohledávka pohozené zvěře",
+      "nazev": "Dohledávka střelené a pohozené zvěře",
       "dlouheVideo": null,
       "klipy": [
         {
@@ -11,16 +11,16 @@
           "nazev": "O co jde",
           "soubor": "dohledavka/Dohledavka_1_O_co_jde.mp4",
           "nahled": "dohledavka/Dohledavka_1_O_co_jde.jpg",
-          "delkaSekund": 23,
-          "velikostBajtu": 861479
+          "delkaSekund": 24,
+          "velikostBajtu": 1204315
         },
         {
           "id": "dohledavka-2",
           "nazev": "Průběh",
           "soubor": "dohledavka/Dohledavka_2_Prubeh.mp4",
           "nahled": "dohledavka/Dohledavka_2_Prubeh.jpg",
-          "delkaSekund": 30,
-          "velikostBajtu": 1460892
+          "delkaSekund": 33,
+          "velikostBajtu": 1841895
         },
         {
           "id": "dohledavka-3",
@@ -28,15 +28,15 @@
           "soubor": "dohledavka/Dohledavka_3_Cas_a_znamky.mp4",
           "nahled": "dohledavka/Dohledavka_3_Cas_a_znamky.jpg",
           "delkaSekund": 21,
-          "velikostBajtu": 478135
+          "velikostBajtu": 776834
         },
         {
           "id": "dohledavka-4",
           "nazev": "Povely",
           "soubor": "dohledavka/Dohledavka_4_Povely.mp4",
           "nahled": "dohledavka/Dohledavka_4_Povely.jpg",
-          "delkaSekund": 38,
-          "velikostBajtu": 1697260
+          "delkaSekund": 44,
+          "velikostBajtu": 2460363
         },
         {
           "id": "dohledavka-5",
@@ -44,15 +44,1707 @@
           "soubor": "dohledavka/Dohledavka_5_Nejcastejsi_chyby.mp4",
           "nahled": "dohledavka/Dohledavka_5_Nejcastejsi_chyby.jpg",
           "delkaSekund": 14,
-          "velikostBajtu": 623733
+          "velikostBajtu": 779763
+        }
+      ]
+    },
+    "hledani-system": {
+      "nazev": "Hledání – systém",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "hledani-1",
+          "nazev": "O co jde",
+          "soubor": "hledani/Hledani_1_O_co_jde.mp4",
+          "nahled": "hledani/Hledani_1_O_co_jde.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 382468
         },
         {
-          "id": "dohledavka-6",
-          "nazev": "Tip na výcvik",
-          "soubor": "dohledavka/Dohledavka_6_Tip_na_vycvik.mp4",
-          "nahled": "dohledavka/Dohledavka_6_Tip_na_vycvik.jpg",
+          "id": "hledani-2",
+          "nazev": "Systém",
+          "soubor": "hledani/Hledani_2_System.mp4",
+          "nahled": "hledani/Hledani_2_System.jpg",
+          "delkaSekund": 32,
+          "velikostBajtu": 1676917
+        },
+        {
+          "id": "hledani-3",
+          "nazev": "Rychlost",
+          "soubor": "hledani/Hledani_3_Rychlost.mp4",
+          "nahled": "hledani/Hledani_3_Rychlost.jpg",
+          "delkaSekund": 20,
+          "velikostBajtu": 1002602
+        },
+        {
+          "id": "hledani-4",
+          "nazev": "Vytrvalost",
+          "soubor": "hledani/Hledani_4_Vytrvalost.mp4",
+          "nahled": "hledani/Hledani_4_Vytrvalost.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 345324
+        },
+        {
+          "id": "hledani-5",
+          "nazev": "Když pes nic nenajde",
+          "soubor": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.mp4",
+          "nahled": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 553961
+        },
+        {
+          "id": "hledani-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "hledani/Hledani_6_Nejcastejsi_chyby.mp4",
+          "nahled": "hledani/Hledani_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 549498
+        }
+      ]
+    },
+    "hledani-rychlost": {
+      "nazev": "Hledání – rychlost",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "hledani-1",
+          "nazev": "O co jde",
+          "soubor": "hledani/Hledani_1_O_co_jde.mp4",
+          "nahled": "hledani/Hledani_1_O_co_jde.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 382468
+        },
+        {
+          "id": "hledani-2",
+          "nazev": "Systém",
+          "soubor": "hledani/Hledani_2_System.mp4",
+          "nahled": "hledani/Hledani_2_System.jpg",
+          "delkaSekund": 32,
+          "velikostBajtu": 1676917
+        },
+        {
+          "id": "hledani-3",
+          "nazev": "Rychlost",
+          "soubor": "hledani/Hledani_3_Rychlost.mp4",
+          "nahled": "hledani/Hledani_3_Rychlost.jpg",
+          "delkaSekund": 20,
+          "velikostBajtu": 1002602
+        },
+        {
+          "id": "hledani-4",
+          "nazev": "Vytrvalost",
+          "soubor": "hledani/Hledani_4_Vytrvalost.mp4",
+          "nahled": "hledani/Hledani_4_Vytrvalost.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 345324
+        },
+        {
+          "id": "hledani-5",
+          "nazev": "Když pes nic nenajde",
+          "soubor": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.mp4",
+          "nahled": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 553961
+        },
+        {
+          "id": "hledani-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "hledani/Hledani_6_Nejcastejsi_chyby.mp4",
+          "nahled": "hledani/Hledani_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 549498
+        }
+      ]
+    },
+    "hledani-vytrvalost": {
+      "nazev": "Hledání – vytrvalost",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "hledani-1",
+          "nazev": "O co jde",
+          "soubor": "hledani/Hledani_1_O_co_jde.mp4",
+          "nahled": "hledani/Hledani_1_O_co_jde.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 382468
+        },
+        {
+          "id": "hledani-2",
+          "nazev": "Systém",
+          "soubor": "hledani/Hledani_2_System.mp4",
+          "nahled": "hledani/Hledani_2_System.jpg",
+          "delkaSekund": 32,
+          "velikostBajtu": 1676917
+        },
+        {
+          "id": "hledani-3",
+          "nazev": "Rychlost",
+          "soubor": "hledani/Hledani_3_Rychlost.mp4",
+          "nahled": "hledani/Hledani_3_Rychlost.jpg",
+          "delkaSekund": 20,
+          "velikostBajtu": 1002602
+        },
+        {
+          "id": "hledani-4",
+          "nazev": "Vytrvalost",
+          "soubor": "hledani/Hledani_4_Vytrvalost.mp4",
+          "nahled": "hledani/Hledani_4_Vytrvalost.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 345324
+        },
+        {
+          "id": "hledani-5",
+          "nazev": "Když pes nic nenajde",
+          "soubor": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.mp4",
+          "nahled": "hledani/Hledani_5_Kdyz_pes_nic_nenajde.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 553961
+        },
+        {
+          "id": "hledani-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "hledani/Hledani_6_Nejcastejsi_chyby.mp4",
+          "nahled": "hledani/Hledani_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 549498
+        }
+      ]
+    },
+    "vystavovani": {
+      "nazev": "Vystavování",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vystavovani-1",
+          "nazev": "O co jde",
+          "soubor": "vystavovani/Vystavovani_1_O_co_jde.mp4",
+          "nahled": "vystavovani/Vystavovani_1_O_co_jde.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 302519
+        },
+        {
+          "id": "vystavovani-2",
+          "nazev": "Vystavování",
+          "soubor": "vystavovani/Vystavovani_2_Vystavovani.mp4",
+          "nahled": "vystavovani/Vystavovani_2_Vystavovani.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 688158
+        },
+        {
+          "id": "vystavovani-3",
+          "nazev": "Stopa a dýchánek",
+          "soubor": "vystavovani/Vystavovani_3_Stopa_a_dychanek.mp4",
+          "nahled": "vystavovani/Vystavovani_3_Stopa_a_dychanek.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 730455
+        },
+        {
+          "id": "vystavovani-4",
+          "nazev": "Musí to ukázat na zvěři",
+          "soubor": "vystavovani/Vystavovani_4_Musi_to_ukazat_na_zveri.mp4",
+          "nahled": "vystavovani/Vystavovani_4_Musi_to_ukazat_na_zveri.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 421091
+        },
+        {
+          "id": "vystavovani-5",
+          "nazev": "Postupování",
+          "soubor": "vystavovani/Vystavovani_5_Postupovani.mp4",
+          "nahled": "vystavovani/Vystavovani_5_Postupovani.jpg",
+          "delkaSekund": 25,
+          "velikostBajtu": 1129636
+        },
+        {
+          "id": "vystavovani-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vystavovani/Vystavovani_6_Nejcastejsi_chyby.mp4",
+          "nahled": "vystavovani/Vystavovani_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 33,
+          "velikostBajtu": 917837
+        }
+      ]
+    },
+    "postupovani": {
+      "nazev": "Postupování",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vystavovani-1",
+          "nazev": "O co jde",
+          "soubor": "vystavovani/Vystavovani_1_O_co_jde.mp4",
+          "nahled": "vystavovani/Vystavovani_1_O_co_jde.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 302519
+        },
+        {
+          "id": "vystavovani-2",
+          "nazev": "Vystavování",
+          "soubor": "vystavovani/Vystavovani_2_Vystavovani.mp4",
+          "nahled": "vystavovani/Vystavovani_2_Vystavovani.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 688158
+        },
+        {
+          "id": "vystavovani-3",
+          "nazev": "Stopa a dýchánek",
+          "soubor": "vystavovani/Vystavovani_3_Stopa_a_dychanek.mp4",
+          "nahled": "vystavovani/Vystavovani_3_Stopa_a_dychanek.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 730455
+        },
+        {
+          "id": "vystavovani-4",
+          "nazev": "Musí to ukázat na zvěři",
+          "soubor": "vystavovani/Vystavovani_4_Musi_to_ukazat_na_zveri.mp4",
+          "nahled": "vystavovani/Vystavovani_4_Musi_to_ukazat_na_zveri.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 421091
+        },
+        {
+          "id": "vystavovani-5",
+          "nazev": "Postupování",
+          "soubor": "vystavovani/Vystavovani_5_Postupovani.mp4",
+          "nahled": "vystavovani/Vystavovani_5_Postupovani.jpg",
+          "delkaSekund": 25,
+          "velikostBajtu": 1129636
+        },
+        {
+          "id": "vystavovani-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vystavovani/Vystavovani_6_Nejcastejsi_chyby.mp4",
+          "nahled": "vystavovani/Vystavovani_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 33,
+          "velikostBajtu": 917837
+        }
+      ]
+    },
+    "nos": {
+      "nazev": "Nos",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "nos-1",
+          "nazev": "O co jde",
+          "soubor": "nos/Nos_1_O_co_jde.mp4",
+          "nahled": "nos/Nos_1_O_co_jde.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 285135
+        },
+        {
+          "id": "nos-2",
+          "nazev": "Na jakou dálku",
+          "soubor": "nos/Nos_2_Na_jakou_dalku.mp4",
+          "nahled": "nos/Nos_2_Na_jakou_dalku.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 898293
+        },
+        {
+          "id": "nos-3",
+          "nazev": "Podmínky",
+          "soubor": "nos/Nos_3_Podminky.mp4",
+          "nahled": "nos/Nos_3_Podminky.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 428358
+        },
+        {
+          "id": "nos-4",
+          "nazev": "Po celé zkoušky",
+          "soubor": "nos/Nos_4_Po_cele_zkousky.mp4",
+          "nahled": "nos/Nos_4_Po_cele_zkousky.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 809457
+        },
+        {
+          "id": "nos-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "nos/Nos_5_Nejcastejsi_chyby.mp4",
+          "nahled": "nos/Nos_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 387305
+        }
+      ]
+    },
+    "klid-pernata": {
+      "nazev": "Klid před zvěří pernatou",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "klid-1",
+          "nazev": "O co jde",
+          "soubor": "klid/Klid_1_O_co_jde.mp4",
+          "nahled": "klid/Klid_1_O_co_jde.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 480545
+        },
+        {
+          "id": "klid-2",
+          "nazev": "Pernatá zvěř",
+          "soubor": "klid/Klid_2_Pernata_zver.mp4",
+          "nahled": "klid/Klid_2_Pernata_zver.jpg",
+          "delkaSekund": 22,
+          "velikostBajtu": 659962
+        },
+        {
+          "id": "klid-3",
+          "nazev": "Pernatá jednička a nula",
+          "soubor": "klid/Klid_3_Pernata_jednicka_a_nula.mp4",
+          "nahled": "klid/Klid_3_Pernata_jednicka_a_nula.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 382102
+        },
+        {
+          "id": "klid-4",
+          "nazev": "Srstnatá zvěř",
+          "soubor": "klid/Klid_4_Srstnata_zver.mp4",
+          "nahled": "klid/Klid_4_Srstnata_zver.jpg",
+          "delkaSekund": 20,
+          "velikostBajtu": 566492
+        },
+        {
+          "id": "klid-5",
+          "nazev": "Srstnatá jednička a nula",
+          "soubor": "klid/Klid_5_Srstnata_jednicka_a_nula.mp4",
+          "nahled": "klid/Klid_5_Srstnata_jednicka_a_nula.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 416553
+        },
+        {
+          "id": "klid-6",
+          "nazev": "Dobře vědět",
+          "soubor": "klid/Klid_6_Dobre_vedet.mp4",
+          "nahled": "klid/Klid_6_Dobre_vedet.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 132458
+        },
+        {
+          "id": "klid-7",
+          "nazev": "Nejčastější chyby",
+          "soubor": "klid/Klid_7_Nejcastejsi_chyby.mp4",
+          "nahled": "klid/Klid_7_Nejcastejsi_chyby.jpg",
           "delkaSekund": 19,
-          "velikostBajtu": 737011
+          "velikostBajtu": 530548
+        }
+      ]
+    },
+    "klid-srstnata": {
+      "nazev": "Klid před zvěří srstnatou",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "klid-1",
+          "nazev": "O co jde",
+          "soubor": "klid/Klid_1_O_co_jde.mp4",
+          "nahled": "klid/Klid_1_O_co_jde.jpg",
+          "delkaSekund": 21,
+          "velikostBajtu": 480545
+        },
+        {
+          "id": "klid-2",
+          "nazev": "Pernatá zvěř",
+          "soubor": "klid/Klid_2_Pernata_zver.mp4",
+          "nahled": "klid/Klid_2_Pernata_zver.jpg",
+          "delkaSekund": 22,
+          "velikostBajtu": 659962
+        },
+        {
+          "id": "klid-3",
+          "nazev": "Pernatá jednička a nula",
+          "soubor": "klid/Klid_3_Pernata_jednicka_a_nula.mp4",
+          "nahled": "klid/Klid_3_Pernata_jednicka_a_nula.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 382102
+        },
+        {
+          "id": "klid-4",
+          "nazev": "Srstnatá zvěř",
+          "soubor": "klid/Klid_4_Srstnata_zver.mp4",
+          "nahled": "klid/Klid_4_Srstnata_zver.jpg",
+          "delkaSekund": 20,
+          "velikostBajtu": 566492
+        },
+        {
+          "id": "klid-5",
+          "nazev": "Srstnatá jednička a nula",
+          "soubor": "klid/Klid_5_Srstnata_jednicka_a_nula.mp4",
+          "nahled": "klid/Klid_5_Srstnata_jednicka_a_nula.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 416553
+        },
+        {
+          "id": "klid-6",
+          "nazev": "Dobře vědět",
+          "soubor": "klid/Klid_6_Dobre_vedet.mp4",
+          "nahled": "klid/Klid_6_Dobre_vedet.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 132458
+        },
+        {
+          "id": "klid-7",
+          "nazev": "Nejčastější chyby",
+          "soubor": "klid/Klid_7_Nejcastejsi_chyby.mp4",
+          "nahled": "klid/Klid_7_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 19,
+          "velikostBajtu": 530548
+        }
+      ]
+    },
+    "chovani-vystrel": {
+      "nazev": "Chování po výstřelu",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vystrel-1",
+          "nazev": "O co jde",
+          "soubor": "vystrel/Vystrel_1_O_co_jde.mp4",
+          "nahled": "vystrel/Vystrel_1_O_co_jde.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 295876
+        },
+        {
+          "id": "vystrel-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "vystrel/Vystrel_2_Jak_se_zkousi.mp4",
+          "nahled": "vystrel/Vystrel_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 495836
+        },
+        {
+          "id": "vystrel-3",
+          "nazev": "Správně",
+          "soubor": "vystrel/Vystrel_3_Spravne.mp4",
+          "nahled": "vystrel/Vystrel_3_Spravne.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 389167
+        },
+        {
+          "id": "vystrel-4",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vystrel/Vystrel_4_Nejcastejsi_chyby.mp4",
+          "nahled": "vystrel/Vystrel_4_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 281257
+        },
+        {
+          "id": "vystrel-5",
+          "nazev": "Nula a vyloučení",
+          "soubor": "vystrel/Vystrel_5_Nula_a_vylouceni.mp4",
+          "nahled": "vystrel/Vystrel_5_Nula_a_vylouceni.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 421202
+        }
+      ]
+    },
+    "zajem-stopa": {
+      "nazev": "Zájem o stopu zvěře",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "stopa-1",
+          "nazev": "O co jde",
+          "soubor": "stopa/Stopa_1_O_co_jde.mp4",
+          "nahled": "stopa/Stopa_1_O_co_jde.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 262032
+        },
+        {
+          "id": "stopa-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "stopa/Stopa_2_Jak_se_zkousi.mp4",
+          "nahled": "stopa/Stopa_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 348619
+        },
+        {
+          "id": "stopa-3",
+          "nazev": "Jak sleduje",
+          "soubor": "stopa/Stopa_3_Jak_sleduje.mp4",
+          "nahled": "stopa/Stopa_3_Jak_sleduje.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 413011
+        },
+        {
+          "id": "stopa-4",
+          "nazev": "Čtyřka a trojka",
+          "soubor": "stopa/Stopa_4_Ctyrka_a_trojka.mp4",
+          "nahled": "stopa/Stopa_4_Ctyrka_a_trojka.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 440494
+        },
+        {
+          "id": "stopa-5",
+          "nazev": "Dvojka a jednička",
+          "soubor": "stopa/Stopa_5_Dvojka_a_jednicka.mp4",
+          "nahled": "stopa/Stopa_5_Dvojka_a_jednicka.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 419522
+        },
+        {
+          "id": "stopa-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "stopa/Stopa_6_Nejcastejsi_chyby.mp4",
+          "nahled": "stopa/Stopa_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 352734
+        }
+      ]
+    },
+    "vodeni": {
+      "nazev": "Vodění na řemeni",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vodeni-1",
+          "nazev": "O co jde",
+          "soubor": "vodeni/Vodeni_1_O_co_jde.mp4",
+          "nahled": "vodeni/Vodeni_1_O_co_jde.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 261163
+        },
+        {
+          "id": "vodeni-2",
+          "nazev": "Jak má pes jít",
+          "soubor": "vodeni/Vodeni_2_Jak_ma_pes_jit.mp4",
+          "nahled": "vodeni/Vodeni_2_Jak_ma_pes_jit.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 670608
+        },
+        {
+          "id": "vodeni-3",
+          "nazev": "Zvěř a výstřel",
+          "soubor": "vodeni/Vodeni_3_Zver_a_vystrel.mp4",
+          "nahled": "vodeni/Vodeni_3_Zver_a_vystrel.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 402763
+        },
+        {
+          "id": "vodeni-4",
+          "nazev": "V lese",
+          "soubor": "vodeni/Vodeni_4_V_lese.mp4",
+          "nahled": "vodeni/Vodeni_4_V_lese.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 600309
+        },
+        {
+          "id": "vodeni-5",
+          "nazev": "Známka",
+          "soubor": "vodeni/Vodeni_5_Znamka.mp4",
+          "nahled": "vodeni/Vodeni_5_Znamka.jpg",
+          "delkaSekund": 5,
+          "velikostBajtu": 130841
+        },
+        {
+          "id": "vodeni-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vodeni/Vodeni_6_Nejcastejsi_chyby.mp4",
+          "nahled": "vodeni/Vodeni_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 481441
+        }
+      ]
+    },
+    "vrozena-chut": {
+      "nazev": "Vrozená chuť k práci",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "chut-1",
+          "nazev": "O co jde",
+          "soubor": "chut/Chut_1_O_co_jde.mp4",
+          "nahled": "chut/Chut_1_O_co_jde.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 211799
+        },
+        {
+          "id": "chut-2",
+          "nazev": "Co se sleduje",
+          "soubor": "chut/Chut_2_Co_se_sleduje.mp4",
+          "nahled": "chut/Chut_2_Co_se_sleduje.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 639174
+        },
+        {
+          "id": "chut-3",
+          "nazev": "Nejlepší pes",
+          "soubor": "chut/Chut_3_Nejlepsi_pes.mp4",
+          "nahled": "chut/Chut_3_Nejlepsi_pes.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 2090596
+        },
+        {
+          "id": "chut-4",
+          "nazev": "Nejčastější chyby",
+          "soubor": "chut/Chut_4_Nejcastejsi_chyby.mp4",
+          "nahled": "chut/Chut_4_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 383967
+        }
+      ]
+    },
+    "poslusnost": {
+      "nazev": "Poslušnost",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "poslusnost-1",
+          "nazev": "O co jde",
+          "soubor": "poslusnost/Poslusnost_1_O_co_jde.mp4",
+          "nahled": "poslusnost/Poslusnost_1_O_co_jde.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 306649
+        },
+        {
+          "id": "poslusnost-2",
+          "nazev": "Jak má poslouchat",
+          "soubor": "poslusnost/Poslusnost_2_Jak_ma_poslouchat.mp4",
+          "nahled": "poslusnost/Poslusnost_2_Jak_ma_poslouchat.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 163811
+        },
+        {
+          "id": "poslusnost-3",
+          "nazev": "Tiché povely",
+          "soubor": "poslusnost/Poslusnost_3_Tiche_povely.mp4",
+          "nahled": "poslusnost/Poslusnost_3_Tiche_povely.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 493304
+        },
+        {
+          "id": "poslusnost-4",
+          "nazev": "Nejčastější chyby",
+          "soubor": "poslusnost/Poslusnost_4_Nejcastejsi_chyby.mp4",
+          "nahled": "poslusnost/Poslusnost_4_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 367629
+        },
+        {
+          "id": "poslusnost-5",
+          "nazev": "Vyloučení",
+          "soubor": "poslusnost/Poslusnost_5_Vylouceni.mp4",
+          "nahled": "poslusnost/Poslusnost_5_Vylouceni.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 394151
+        }
+      ]
+    },
+    "spolecny-hon": {
+      "nazev": "Společný hon",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "hon-1",
+          "nazev": "O co jde",
+          "soubor": "hon/Hon_1_O_co_jde.mp4",
+          "nahled": "hon/Hon_1_O_co_jde.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 360947
+        },
+        {
+          "id": "hon-2",
+          "nazev": "Jak pes pracuje",
+          "soubor": "hon/Hon_2_Jak_pes_pracuje.mp4",
+          "nahled": "hon/Hon_2_Jak_pes_pracuje.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 684620
+        },
+        {
+          "id": "hon-3",
+          "nazev": "Na řemeni nebo u nohy",
+          "soubor": "hon/Hon_3_Na_remeni_nebo_u_nohy.mp4",
+          "nahled": "hon/Hon_3_Na_remeni_nebo_u_nohy.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 347089
+        },
+        {
+          "id": "hon-4",
+          "nazev": "Střelba a přinášení",
+          "soubor": "hon/Hon_4_Strelba_a_prinaseni.mp4",
+          "nahled": "hon/Hon_4_Strelba_a_prinaseni.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 780875
+        },
+        {
+          "id": "hon-5",
+          "nazev": "Co se hodnotí",
+          "soubor": "hon/Hon_5_Co_se_hodnoti.mp4",
+          "nahled": "hon/Hon_5_Co_se_hodnoti.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 286909
+        },
+        {
+          "id": "hon-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "hon/Hon_6_Nejcastejsi_chyby.mp4",
+          "nahled": "hon/Hon_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 849751
+        }
+      ]
+    },
+    "vlecka": {
+      "nazev": "Vlečka se zvěří pernatou a srstnatou",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vlecka-1",
+          "nazev": "O co jde",
+          "soubor": "vlecka/Vlecka_1_O_co_jde.mp4",
+          "nahled": "vlecka/Vlecka_1_O_co_jde.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 327935
+        },
+        {
+          "id": "vlecka-2",
+          "nazev": "Jak se zakládá",
+          "soubor": "vlecka/Vlecka_2_Jak_se_zaklada.mp4",
+          "nahled": "vlecka/Vlecka_2_Jak_se_zaklada.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 887617
+        },
+        {
+          "id": "vlecka-3",
+          "nazev": "Nasazení",
+          "soubor": "vlecka/Vlecka_3_Nasazeni.mp4",
+          "nahled": "vlecka/Vlecka_3_Nasazeni.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 625738
+        },
+        {
+          "id": "vlecka-4",
+          "nazev": "Povely a nasazení",
+          "soubor": "vlecka/Vlecka_4_Povely_a_nasazeni.mp4",
+          "nahled": "vlecka/Vlecka_4_Povely_a_nasazeni.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 353187
+        },
+        {
+          "id": "vlecka-5",
+          "nazev": "Známky podle času",
+          "soubor": "vlecka/Vlecka_5_Znamky_podle_casu.mp4",
+          "nahled": "vlecka/Vlecka_5_Znamky_podle_casu.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 469279
+        },
+        {
+          "id": "vlecka-6",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vlecka/Vlecka_6_Nejcastejsi_chyby.mp4",
+          "nahled": "vlecka/Vlecka_6_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 425473
+        }
+      ]
+    },
+    "prinaseni-pernate": {
+      "nazev": "Přinášení pernaté zvěře",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "prinaseni-1",
+          "nazev": "O co jde",
+          "soubor": "prinaseni/Prinaseni_1_O_co_jde.mp4",
+          "nahled": "prinaseni/Prinaseni_1_O_co_jde.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 337573
+        },
+        {
+          "id": "prinaseni-2",
+          "nazev": "Vypuštění",
+          "soubor": "prinaseni/Prinaseni_2_Vypusteni.mp4",
+          "nahled": "prinaseni/Prinaseni_2_Vypusteni.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 423974
+        },
+        {
+          "id": "prinaseni-3",
+          "nazev": "Správné přinesení",
+          "soubor": "prinaseni/Prinaseni_3_Spravne_prineseni.mp4",
+          "nahled": "prinaseni/Prinaseni_3_Spravne_prineseni.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 666960
+        },
+        {
+          "id": "prinaseni-4",
+          "nazev": "Omezení známky",
+          "soubor": "prinaseni/Prinaseni_4_Omezeni_znamky.mp4",
+          "nahled": "prinaseni/Prinaseni_4_Omezeni_znamky.jpg",
+          "delkaSekund": 19,
+          "velikostBajtu": 445062
+        },
+        {
+          "id": "prinaseni-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.mp4",
+          "nahled": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 511874
+        },
+        {
+          "id": "prinaseni-6",
+          "nazev": "Nula",
+          "soubor": "prinaseni/Prinaseni_6_Nula.mp4",
+          "nahled": "prinaseni/Prinaseni_6_Nula.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 239395
+        }
+      ]
+    },
+    "prinaseni-srstnate": {
+      "nazev": "Přinášení srstnaté zvěře",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "prinaseni-1",
+          "nazev": "O co jde",
+          "soubor": "prinaseni/Prinaseni_1_O_co_jde.mp4",
+          "nahled": "prinaseni/Prinaseni_1_O_co_jde.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 337573
+        },
+        {
+          "id": "prinaseni-2",
+          "nazev": "Vypuštění",
+          "soubor": "prinaseni/Prinaseni_2_Vypusteni.mp4",
+          "nahled": "prinaseni/Prinaseni_2_Vypusteni.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 423974
+        },
+        {
+          "id": "prinaseni-3",
+          "nazev": "Správné přinesení",
+          "soubor": "prinaseni/Prinaseni_3_Spravne_prineseni.mp4",
+          "nahled": "prinaseni/Prinaseni_3_Spravne_prineseni.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 666960
+        },
+        {
+          "id": "prinaseni-4",
+          "nazev": "Omezení známky",
+          "soubor": "prinaseni/Prinaseni_4_Omezeni_znamky.mp4",
+          "nahled": "prinaseni/Prinaseni_4_Omezeni_znamky.jpg",
+          "delkaSekund": 19,
+          "velikostBajtu": 445062
+        },
+        {
+          "id": "prinaseni-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.mp4",
+          "nahled": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 511874
+        },
+        {
+          "id": "prinaseni-6",
+          "nazev": "Nula",
+          "soubor": "prinaseni/Prinaseni_6_Nula.mp4",
+          "nahled": "prinaseni/Prinaseni_6_Nula.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 239395
+        }
+      ]
+    },
+    "prinaseni-liska": {
+      "nazev": "Přinášení lišky",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "prinaseni-1",
+          "nazev": "O co jde",
+          "soubor": "prinaseni/Prinaseni_1_O_co_jde.mp4",
+          "nahled": "prinaseni/Prinaseni_1_O_co_jde.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 337573
+        },
+        {
+          "id": "prinaseni-2",
+          "nazev": "Vypuštění",
+          "soubor": "prinaseni/Prinaseni_2_Vypusteni.mp4",
+          "nahled": "prinaseni/Prinaseni_2_Vypusteni.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 423974
+        },
+        {
+          "id": "prinaseni-3",
+          "nazev": "Správné přinesení",
+          "soubor": "prinaseni/Prinaseni_3_Spravne_prineseni.mp4",
+          "nahled": "prinaseni/Prinaseni_3_Spravne_prineseni.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 666960
+        },
+        {
+          "id": "prinaseni-4",
+          "nazev": "Omezení známky",
+          "soubor": "prinaseni/Prinaseni_4_Omezeni_znamky.mp4",
+          "nahled": "prinaseni/Prinaseni_4_Omezeni_znamky.jpg",
+          "delkaSekund": 19,
+          "velikostBajtu": 445062
+        },
+        {
+          "id": "prinaseni-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.mp4",
+          "nahled": "prinaseni/Prinaseni_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 511874
+        },
+        {
+          "id": "prinaseni-6",
+          "nazev": "Nula",
+          "soubor": "prinaseni/Prinaseni_6_Nula.mp4",
+          "nahled": "prinaseni/Prinaseni_6_Nula.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 239395
+        }
+      ]
+    },
+    "kachna-voda": {
+      "nazev": "Přinášení kachny z hluboké vody",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "kachna-1",
+          "nazev": "O co jde",
+          "soubor": "kachna/Kachna_1_O_co_jde.mp4",
+          "nahled": "kachna/Kachna_1_O_co_jde.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 206556
+        },
+        {
+          "id": "kachna-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "kachna/Kachna_2_Jak_se_zkousi.mp4",
+          "nahled": "kachna/Kachna_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 365455
+        },
+        {
+          "id": "kachna-3",
+          "nazev": "Správně",
+          "soubor": "kachna/Kachna_3_Spravne.mp4",
+          "nahled": "kachna/Kachna_3_Spravne.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 441946
+        },
+        {
+          "id": "kachna-4",
+          "nazev": "Povely",
+          "soubor": "kachna/Kachna_4_Povely.mp4",
+          "nahled": "kachna/Kachna_4_Povely.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 195859
+        },
+        {
+          "id": "kachna-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "kachna/Kachna_5_Nejcastejsi_chyby.mp4",
+          "nahled": "kachna/Kachna_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 526952
+        }
+      ]
+    },
+    "ochota-voda": {
+      "nazev": "Ochota k práci v hluboké vodě",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "ochota-1",
+          "nazev": "O co jde",
+          "soubor": "ochota/Ochota_1_O_co_jde.mp4",
+          "nahled": "ochota/Ochota_1_O_co_jde.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 253008
+        },
+        {
+          "id": "ochota-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "ochota/Ochota_2_Jak_se_zkousi.mp4",
+          "nahled": "ochota/Ochota_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 548010
+        },
+        {
+          "id": "ochota-3",
+          "nazev": "Čtyřka a trojka",
+          "soubor": "ochota/Ochota_3_Ctyrka_a_trojka.mp4",
+          "nahled": "ochota/Ochota_3_Ctyrka_a_trojka.jpg",
+          "delkaSekund": 16,
+          "velikostBajtu": 421346
+        },
+        {
+          "id": "ochota-4",
+          "nazev": "Dvojka, jednička, nula",
+          "soubor": "ochota/Ochota_4_Dvojka_jednicka_nula.mp4",
+          "nahled": "ochota/Ochota_4_Dvojka_jednicka_nula.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 431229
+        },
+        {
+          "id": "ochota-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "ochota/Ochota_5_Nejcastejsi_chyby.mp4",
+          "nahled": "ochota/Ochota_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 343720
+        }
+      ]
+    },
+    "nahaneni": {
+      "nazev": "Nahánění a dohledávka střelené kachny v rákosí",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "nahaneni-1",
+          "nazev": "O co jde",
+          "soubor": "nahaneni/Nahaneni_1_O_co_jde.mp4",
+          "nahled": "nahaneni/Nahaneni_1_O_co_jde.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 240508
+        },
+        {
+          "id": "nahaneni-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "nahaneni/Nahaneni_2_Jak_se_zkousi.mp4",
+          "nahled": "nahaneni/Nahaneni_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 18,
+          "velikostBajtu": 840402
+        },
+        {
+          "id": "nahaneni-3",
+          "nazev": "Vybíhání z rákosí",
+          "soubor": "nahaneni/Nahaneni_3_Vybihani_z_rakosi.mp4",
+          "nahled": "nahaneni/Nahaneni_3_Vybihani_z_rakosi.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 461639
+        },
+        {
+          "id": "nahaneni-4",
+          "nazev": "Čtyřka a trojka",
+          "soubor": "nahaneni/Nahaneni_4_Ctyrka_a_trojka.mp4",
+          "nahled": "nahaneni/Nahaneni_4_Ctyrka_a_trojka.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 395760
+        },
+        {
+          "id": "nahaneni-5",
+          "nazev": "Dvojka a jednička",
+          "soubor": "nahaneni/Nahaneni_5_Dvojka_a_jednicka.mp4",
+          "nahled": "nahaneni/Nahaneni_5_Dvojka_a_jednicka.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 366943
+        },
+        {
+          "id": "nahaneni-6",
+          "nazev": "Vyloučení",
+          "soubor": "nahaneni/Nahaneni_6_Vylouceni.mp4",
+          "nahled": "nahaneni/Nahaneni_6_Vylouceni.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 344155
+        }
+      ]
+    },
+    "dohledavka-kachny": {
+      "nazev": "Dohledávka pohozené kachny v rákosí",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "dohledavka-kachny-1",
+          "nazev": "O co jde",
+          "soubor": "dohledavka-kachny/KachnaR_1_O_co_jde.mp4",
+          "nahled": "dohledavka-kachny/KachnaR_1_O_co_jde.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 218280
+        },
+        {
+          "id": "dohledavka-kachny-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "dohledavka-kachny/KachnaR_2_Jak_se_zkousi.mp4",
+          "nahled": "dohledavka-kachny/KachnaR_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 515244
+        },
+        {
+          "id": "dohledavka-kachny-3",
+          "nazev": "Pravidla",
+          "soubor": "dohledavka-kachny/KachnaR_3_Pravidla.mp4",
+          "nahled": "dohledavka-kachny/KachnaR_3_Pravidla.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 491915
+        },
+        {
+          "id": "dohledavka-kachny-4",
+          "nazev": "Známky",
+          "soubor": "dohledavka-kachny/KachnaR_4_Znamky.mp4",
+          "nahled": "dohledavka-kachny/KachnaR_4_Znamky.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 412718
+        },
+        {
+          "id": "dohledavka-kachny-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "dohledavka-kachny/KachnaR_5_Nejcastejsi_chyby.mp4",
+          "nahled": "dohledavka-kachny/KachnaR_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 258912
+        }
+      ]
+    },
+    "chovani-stanoviste-voda": {
+      "nazev": "Chování na stanovišti u vody",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "stanoviste-1",
+          "nazev": "O co jde",
+          "soubor": "stanoviste/Stanoviste_1_O_co_jde.mp4",
+          "nahled": "stanoviste/Stanoviste_1_O_co_jde.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 224381
+        },
+        {
+          "id": "stanoviste-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "stanoviste/Stanoviste_2_Jak_se_zkousi.mp4",
+          "nahled": "stanoviste/Stanoviste_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 613587
+        },
+        {
+          "id": "stanoviste-3",
+          "nazev": "Volně nebo na vodítku",
+          "soubor": "stanoviste/Stanoviste_3_Volne_nebo_na_voditku.mp4",
+          "nahled": "stanoviste/Stanoviste_3_Volne_nebo_na_voditku.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 295075
+        },
+        {
+          "id": "stanoviste-4",
+          "nazev": "Absolutní klid",
+          "soubor": "stanoviste/Stanoviste_4_Absolutni_klid.mp4",
+          "nahled": "stanoviste/Stanoviste_4_Absolutni_klid.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 185917
+        },
+        {
+          "id": "stanoviste-5",
+          "nazev": "Nula",
+          "soubor": "stanoviste/Stanoviste_5_Nula.mp4",
+          "nahled": "stanoviste/Stanoviste_5_Nula.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 216552
+        }
+      ]
+    },
+    "chovani-stanoviste-les": {
+      "nazev": "Chování na stanovišti",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "stanoviste-1",
+          "nazev": "O co jde",
+          "soubor": "stanoviste/Stanoviste_1_O_co_jde.mp4",
+          "nahled": "stanoviste/Stanoviste_1_O_co_jde.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 224381
+        },
+        {
+          "id": "stanoviste-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "stanoviste/Stanoviste_2_Jak_se_zkousi.mp4",
+          "nahled": "stanoviste/Stanoviste_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 11,
+          "velikostBajtu": 613587
+        },
+        {
+          "id": "stanoviste-3",
+          "nazev": "Volně nebo na vodítku",
+          "soubor": "stanoviste/Stanoviste_3_Volne_nebo_na_voditku.mp4",
+          "nahled": "stanoviste/Stanoviste_3_Volne_nebo_na_voditku.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 295075
+        },
+        {
+          "id": "stanoviste-4",
+          "nazev": "Absolutní klid",
+          "soubor": "stanoviste/Stanoviste_4_Absolutni_klid.mp4",
+          "nahled": "stanoviste/Stanoviste_4_Absolutni_klid.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 185917
+        },
+        {
+          "id": "stanoviste-5",
+          "nazev": "Nula",
+          "soubor": "stanoviste/Stanoviste_5_Nula.mp4",
+          "nahled": "stanoviste/Stanoviste_5_Nula.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 216552
+        }
+      ]
+    },
+    "liska-prekazka": {
+      "nazev": "Přinášení lišky přes překážku",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "liska-prekazka-1",
+          "nazev": "O co jde",
+          "soubor": "liska-prekazka/Liska_1_O_co_jde.mp4",
+          "nahled": "liska-prekazka/Liska_1_O_co_jde.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 186380
+        },
+        {
+          "id": "liska-prekazka-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "liska-prekazka/Liska_2_Jak_se_zkousi.mp4",
+          "nahled": "liska-prekazka/Liska_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 574347
+        },
+        {
+          "id": "liska-prekazka-3",
+          "nazev": "Správně",
+          "soubor": "liska-prekazka/Liska_3_Spravne.mp4",
+          "nahled": "liska-prekazka/Liska_3_Spravne.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 575244
+        },
+        {
+          "id": "liska-prekazka-4",
+          "nazev": "Vůdce",
+          "soubor": "liska-prekazka/Liska_4_Vudce.mp4",
+          "nahled": "liska-prekazka/Liska_4_Vudce.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 558989
+        },
+        {
+          "id": "liska-prekazka-5",
+          "nazev": "Povely a limit",
+          "soubor": "liska-prekazka/Liska_5_Povely_a_limit.mp4",
+          "nahled": "liska-prekazka/Liska_5_Povely_a_limit.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 241822
+        }
+      ]
+    },
+    "soulacka": {
+      "nazev": "Šoulačka s odložením",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "soulacka-1",
+          "nazev": "O co jde",
+          "soubor": "soulacka/Soulacka_1_O_co_jde.mp4",
+          "nahled": "soulacka/Soulacka_1_O_co_jde.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 220123
+        },
+        {
+          "id": "soulacka-2",
+          "nazev": "První odložení",
+          "soubor": "soulacka/Soulacka_2_Prvni_odlozeni.mp4",
+          "nahled": "soulacka/Soulacka_2_Prvni_odlozeni.jpg",
+          "delkaSekund": 15,
+          "velikostBajtu": 571498
+        },
+        {
+          "id": "soulacka-3",
+          "nazev": "Druhé odložení",
+          "soubor": "soulacka/Soulacka_3_Druhe_odlozeni.mp4",
+          "nahled": "soulacka/Soulacka_3_Druhe_odlozeni.jpg",
+          "delkaSekund": 16,
+          "velikostBajtu": 675407
+        },
+        {
+          "id": "soulacka-4",
+          "nazev": "Když pes odejde",
+          "soubor": "soulacka/Soulacka_4_Kdyz_pes_odejde.mp4",
+          "nahled": "soulacka/Soulacka_4_Kdyz_pes_odejde.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 256248
+        },
+        {
+          "id": "soulacka-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "soulacka/Soulacka_5_Nejcastejsi_chyby.mp4",
+          "nahled": "soulacka/Soulacka_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 335073
+        }
+      ]
+    },
+    "stopa-vodic": {
+      "nazev": "Práce na pobarvené stopě – vodič",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "pobarvena-stopa-1",
+          "nazev": "O co jde",
+          "soubor": "pobarvena-stopa/Barva_1_O_co_jde.mp4",
+          "nahled": "pobarvena-stopa/Barva_1_O_co_jde.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 253084
+        },
+        {
+          "id": "pobarvena-stopa-2",
+          "nazev": "Stopa",
+          "soubor": "pobarvena-stopa/Barva_2_Stopa.mp4",
+          "nahled": "pobarvena-stopa/Barva_2_Stopa.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 550598
+        },
+        {
+          "id": "pobarvena-stopa-3",
+          "nazev": "Vodič",
+          "soubor": "pobarvena-stopa/Barva_3_Vodic.mp4",
+          "nahled": "pobarvena-stopa/Barva_3_Vodic.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 754991
+        },
+        {
+          "id": "pobarvena-stopa-4",
+          "nazev": "Oznamovač",
+          "soubor": "pobarvena-stopa/Barva_4_Oznamovac.mp4",
+          "nahled": "pobarvena-stopa/Barva_4_Oznamovac.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 525175
+        },
+        {
+          "id": "pobarvena-stopa-5",
+          "nazev": "Hlasič",
+          "soubor": "pobarvena-stopa/Barva_5_Hlasic.mp4",
+          "nahled": "pobarvena-stopa/Barva_5_Hlasic.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 633754
+        },
+        {
+          "id": "pobarvena-stopa-6",
+          "nazev": "Nula a vyloučení",
+          "soubor": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.mp4",
+          "nahled": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 194779
+        }
+      ]
+    },
+    "stopa-oznamovac": {
+      "nazev": "Práce na pobarvené stopě – oznamovač",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "pobarvena-stopa-1",
+          "nazev": "O co jde",
+          "soubor": "pobarvena-stopa/Barva_1_O_co_jde.mp4",
+          "nahled": "pobarvena-stopa/Barva_1_O_co_jde.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 253084
+        },
+        {
+          "id": "pobarvena-stopa-2",
+          "nazev": "Stopa",
+          "soubor": "pobarvena-stopa/Barva_2_Stopa.mp4",
+          "nahled": "pobarvena-stopa/Barva_2_Stopa.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 550598
+        },
+        {
+          "id": "pobarvena-stopa-3",
+          "nazev": "Vodič",
+          "soubor": "pobarvena-stopa/Barva_3_Vodic.mp4",
+          "nahled": "pobarvena-stopa/Barva_3_Vodic.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 754991
+        },
+        {
+          "id": "pobarvena-stopa-4",
+          "nazev": "Oznamovač",
+          "soubor": "pobarvena-stopa/Barva_4_Oznamovac.mp4",
+          "nahled": "pobarvena-stopa/Barva_4_Oznamovac.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 525175
+        },
+        {
+          "id": "pobarvena-stopa-5",
+          "nazev": "Hlasič",
+          "soubor": "pobarvena-stopa/Barva_5_Hlasic.mp4",
+          "nahled": "pobarvena-stopa/Barva_5_Hlasic.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 633754
+        },
+        {
+          "id": "pobarvena-stopa-6",
+          "nazev": "Nula a vyloučení",
+          "soubor": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.mp4",
+          "nahled": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 194779
+        }
+      ]
+    },
+    "stopa-hlasic": {
+      "nazev": "Práce na pobarvené stopě – hlasič",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "pobarvena-stopa-1",
+          "nazev": "O co jde",
+          "soubor": "pobarvena-stopa/Barva_1_O_co_jde.mp4",
+          "nahled": "pobarvena-stopa/Barva_1_O_co_jde.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 253084
+        },
+        {
+          "id": "pobarvena-stopa-2",
+          "nazev": "Stopa",
+          "soubor": "pobarvena-stopa/Barva_2_Stopa.mp4",
+          "nahled": "pobarvena-stopa/Barva_2_Stopa.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 550598
+        },
+        {
+          "id": "pobarvena-stopa-3",
+          "nazev": "Vodič",
+          "soubor": "pobarvena-stopa/Barva_3_Vodic.mp4",
+          "nahled": "pobarvena-stopa/Barva_3_Vodic.jpg",
+          "delkaSekund": 17,
+          "velikostBajtu": 754991
+        },
+        {
+          "id": "pobarvena-stopa-4",
+          "nazev": "Oznamovač",
+          "soubor": "pobarvena-stopa/Barva_4_Oznamovac.mp4",
+          "nahled": "pobarvena-stopa/Barva_4_Oznamovac.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 525175
+        },
+        {
+          "id": "pobarvena-stopa-5",
+          "nazev": "Hlasič",
+          "soubor": "pobarvena-stopa/Barva_5_Hlasic.mp4",
+          "nahled": "pobarvena-stopa/Barva_5_Hlasic.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 633754
+        },
+        {
+          "id": "pobarvena-stopa-6",
+          "nazev": "Nula a vyloučení",
+          "soubor": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.mp4",
+          "nahled": "pobarvena-stopa/Barva_6_Nula_a_vylouceni.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 194779
+        }
+      ]
+    },
+    "vlecka-srstnata": {
+      "nazev": "Vlečka se zvěří srstnatou",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vlecky-les-1",
+          "nazev": "O co jde",
+          "soubor": "vlecky-les/VleckaL_1_O_co_jde.mp4",
+          "nahled": "vlecky-les/VleckaL_1_O_co_jde.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 195446
+        },
+        {
+          "id": "vlecky-les-2",
+          "nazev": "Vlečka",
+          "soubor": "vlecky-les/VleckaL_2_Vlecka.mp4",
+          "nahled": "vlecky-les/VleckaL_2_Vlecka.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 416237
+        },
+        {
+          "id": "vlecky-les-3",
+          "nazev": "Nasazení a povely",
+          "soubor": "vlecky-les/VleckaL_3_Nasazeni_a_povely.mp4",
+          "nahled": "vlecky-les/VleckaL_3_Nasazeni_a_povely.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 350118
+        },
+        {
+          "id": "vlecky-les-4",
+          "nazev": "Známky",
+          "soubor": "vlecky-les/VleckaL_4_Znamky.mp4",
+          "nahled": "vlecky-les/VleckaL_4_Znamky.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 445918
+        },
+        {
+          "id": "vlecky-les-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vlecky-les/VleckaL_5_Nejcastejsi_chyby.mp4",
+          "nahled": "vlecky-les/VleckaL_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 286914
+        }
+      ]
+    },
+    "vlecka-liska": {
+      "nazev": "Vlečka s liškou",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "vlecky-les-1",
+          "nazev": "O co jde",
+          "soubor": "vlecky-les/VleckaL_1_O_co_jde.mp4",
+          "nahled": "vlecky-les/VleckaL_1_O_co_jde.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 195446
+        },
+        {
+          "id": "vlecky-les-2",
+          "nazev": "Vlečka",
+          "soubor": "vlecky-les/VleckaL_2_Vlecka.mp4",
+          "nahled": "vlecky-les/VleckaL_2_Vlecka.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 416237
+        },
+        {
+          "id": "vlecky-les-3",
+          "nazev": "Nasazení a povely",
+          "soubor": "vlecky-les/VleckaL_3_Nasazeni_a_povely.mp4",
+          "nahled": "vlecky-les/VleckaL_3_Nasazeni_a_povely.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 350118
+        },
+        {
+          "id": "vlecky-les-4",
+          "nazev": "Známky",
+          "soubor": "vlecky-les/VleckaL_4_Znamky.mp4",
+          "nahled": "vlecky-les/VleckaL_4_Znamky.jpg",
+          "delkaSekund": 14,
+          "velikostBajtu": 445918
+        },
+        {
+          "id": "vlecky-les-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "vlecky-les/VleckaL_5_Nejcastejsi_chyby.mp4",
+          "nahled": "vlecky-les/VleckaL_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 286914
+        }
+      ]
+    },
+    "vyhledavani-houstiny": {
+      "nazev": "Vyhledávání zvěře v houštinách",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "houstiny-1",
+          "nazev": "Koeficient",
+          "soubor": "houstiny/Houstiny_1_Koeficient.mp4",
+          "nahled": "houstiny/Houstiny_1_Koeficient.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 175919
+        },
+        {
+          "id": "houstiny-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "houstiny/Houstiny_2_Jak_se_zkousi.mp4",
+          "nahled": "houstiny/Houstiny_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 501795
+        },
+        {
+          "id": "houstiny-3",
+          "nazev": "Ochota",
+          "soubor": "houstiny/Houstiny_3_Ochota.mp4",
+          "nahled": "houstiny/Houstiny_3_Ochota.jpg",
+          "delkaSekund": 8,
+          "velikostBajtu": 387512
+        },
+        {
+          "id": "houstiny-4",
+          "nazev": "Za zdravou zvěří",
+          "soubor": "houstiny/Houstiny_4_Za_zdravou_zveri.mp4",
+          "nahled": "houstiny/Houstiny_4_Za_zdravou_zveri.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 350644
+        },
+        {
+          "id": "houstiny-5",
+          "nazev": "Nejčastější chyby",
+          "soubor": "houstiny/Houstiny_5_Nejcastejsi_chyby.mp4",
+          "nahled": "houstiny/Houstiny_5_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 13,
+          "velikostBajtu": 307443
+        }
+      ]
+    },
+    "slideni": {
+      "nazev": "Slídění",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "slideni-1",
+          "nazev": "Koeficient",
+          "soubor": "slideni/Slideni_1_Koeficient.mp4",
+          "nahled": "slideni/Slideni_1_Koeficient.jpg",
+          "delkaSekund": 6,
+          "velikostBajtu": 169775
+        },
+        {
+          "id": "slideni-2",
+          "nazev": "Kde a jak",
+          "soubor": "slideni/Slideni_2_Kde_a_jak.mp4",
+          "nahled": "slideni/Slideni_2_Kde_a_jak.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 618594
+        },
+        {
+          "id": "slideni-3",
+          "nazev": "Zvěř a výstřel",
+          "soubor": "slideni/Slideni_3_Zver_a_vystrel.mp4",
+          "nahled": "slideni/Slideni_3_Zver_a_vystrel.jpg",
+          "delkaSekund": 9,
+          "velikostBajtu": 428858
+        },
+        {
+          "id": "slideni-4",
+          "nazev": "Nejčastější chyby",
+          "soubor": "slideni/Slideni_4_Nejcastejsi_chyby.mp4",
+          "nahled": "slideni/Slideni_4_Nejcastejsi_chyby.jpg",
+          "delkaSekund": 12,
+          "velikostBajtu": 287799
+        }
+      ]
+    },
+    "dohledavka-liska": {
+      "nazev": "Dohledávka pohozené lišky",
+      "dlouheVideo": null,
+      "klipy": [
+        {
+          "id": "dohledavka-lisky-1",
+          "nazev": "Koeficient",
+          "soubor": "dohledavka-lisky/DohlLiska_1_Koeficient.mp4",
+          "nahled": "dohledavka-lisky/DohlLiska_1_Koeficient.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 188947
+        },
+        {
+          "id": "dohledavka-lisky-2",
+          "nazev": "Jak se zkouší",
+          "soubor": "dohledavka-lisky/DohlLiska_2_Jak_se_zkousi.mp4",
+          "nahled": "dohledavka-lisky/DohlLiska_2_Jak_se_zkousi.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 516344
+        },
+        {
+          "id": "dohledavka-lisky-3",
+          "nazev": "Známky",
+          "soubor": "dohledavka-lisky/DohlLiska_3_Znamky.mp4",
+          "nahled": "dohledavka-lisky/DohlLiska_3_Znamky.jpg",
+          "delkaSekund": 10,
+          "velikostBajtu": 352868
+        },
+        {
+          "id": "dohledavka-lisky-4",
+          "nazev": "Přinesení",
+          "soubor": "dohledavka-lisky/DohlLiska_4_Prinaseni.mp4",
+          "nahled": "dohledavka-lisky/DohlLiska_4_Prinaseni.jpg",
+          "delkaSekund": 7,
+          "velikostBajtu": 169630
         }
       ]
     }
