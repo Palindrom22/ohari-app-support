@@ -1,0 +1,23 @@
+{
+  "verze": 1,
+  "pruvodce": {
+    "nazev": "Jak používat aplikaci",
+    "soubor": "Jak_pouzivat_aplikaci.mp4",
+    "nahled": "Jak_pouzivat_aplikaci.jpg",
+    "delkaSekund": 198,
+    "text": "Krátká prohlídka aplikace: zkušební řád a videa k disciplínám, trénink se stopkami a deníkem, zápis zkoušek, termíny, zdraví psů a počasí."
+  },
+  "novinky": {
+    "1.0.7": {
+      "nazev": "Co je nového",
+      "soubor": null,
+      "body": [
+        "Videa k disciplínám se pouští přes celou obrazovku a telefon jde otočit na šířku.",
+        "Klipy jdou automaticky za sebou, zvuk jde vypnout a sekce Videa je rozbalovací.",
+        "Každá disciplína má na konci klip „Zapamatuj si“ se shrnutím.",
+        "Přesnější popisy a chyby všech disciplín podle zkušebního řádu.",
+        "Nový průvodce aplikací – najdeš ho na úvodní obrazovce pod „Jak používat aplikaci“."
+      ]
+    }
+  }
+}
